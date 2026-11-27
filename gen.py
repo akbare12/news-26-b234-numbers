@@ -148,7 +148,7 @@ STRIP = [
 
 UTC = [
     ("01:00", "Korea lifts rate"),
-    ("06:00", "Kyiv mall hit"),
+    ("06:00", "Kyiv 87 down"),
     ("07:50", "Norse halts flights"),
     ("09:30", "UK migration 77,000"),
     ("12:01", "UKMTO warning"),
@@ -210,7 +210,7 @@ CARDS = [
          src="Reuters", badge="7", scene="kyiv"),
     dict(n=6, region="EUROPE", city=(50.0, 36.2), tag="C",
          head="Strikes kill couple in Kharkiv",
-         deck="Drone hits tower; 18 hurt in Kryvyi Rih.",
+         deck="Drone hits tower block; couple killed.",
          src="Reuters", badge="18", scene="kharkiv"),
     dict(n=7, region="SOUTHEAST ASIA", city=(-6.6, 106.8), tag="C",
          head="Bogor mine flood kills 13",
@@ -231,7 +231,7 @@ CARDS = [
     dict(n=11, region="EUROPE", city=(50.9, 7.0), tag="C",
          head="Cologne synagogue plot: 2 held",
          deck="Iraqi suspects held in Cologne, Heidelberg.",
-         src="WORLD NOW", badge="2", scene="cologne"),
+         src="Reuters", badge="2", scene="cologne"),
     dict(n=12, region="SOUTH AMERICA", city=(-34.6, -58.4), tag="C",
          head="Argentina axes 2027 primaries",
          deck="Milei reform passes 43-29; primaries off.",
